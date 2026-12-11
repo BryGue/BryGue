@@ -1,16 +1,25 @@
-## Hi there 👋
+# Buenass, soy Bryan
+**Estudiante de Ciencia de Datos e Inteligencia Artificial | Analítica de Datos, Estadística y Machine Learning**
 
-<!--
-**BryGue/BryGue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Enfocado en transformar datos crudos en decisiones de negocio mediante limpieza, análisis exploratorio (EDA) y visualización estadística, con proyección hacia **Machine Learning e Inteligencia Artificial aplicada** (modelado predictivo, clasificación y *credit scoring*).
 
-Here are some ideas to get you started:
+### 🎯 Áreas de Interés y Enfoque
+* **Analítica de Datos y BI:** Diagnóstico de negocio, diseño de KPIs y dashboards ejecutivos.
+* **Machine Learning e IA:** Aprendizaje supervisado, ingeniería de características, modelos de clasificación y regresión, y evaluación de riesgo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Herramientas y Tecnologías
+* **Análisis y Manipulación:** Excel (Tablas Dinámicas, Limpieza y análisis exploratorio), Python (Pandas, NumPy), R
+* **Visualización y BI:** Python (Matplotlib, Seaborn), R y diseño de gráficos
+* **Bases de Datos:** SQL (Consultas y estructuración)
+
+### 📊 Proyectos Destacados
+1. **[Análisis de Riesgo Crediticio y Morosidad de Cartera (Excel)](https://github.com/BryGue/Analisis-riesgo-crediticio)**  
+   Auditoría de calidad de datos, tablas dinámicas y dashboard ejecutivo sobre +32,500 registros crediticios para identificar factores de default y reglas de aprobación.
+2. **[Análisis Exploratorio de Divorcios en Ecuador 2024 (R)](https://github.com/BryGue/analisis-estadistico-divorcios-guayaquil-2024)**  
+   Limpieza, segmentación demográfica y análisis estadístico de tendencias nacionales con visualización de datos.
+3. **[Análisis Estadístico de Matrimonios en Ecuador 2023 (Python)](https://github.com/BryGue/analisis-matrimonios-ecuador-inec-2023)**
+   Incluye limpieza de valores faltantes, imputación estadística, ingeniería de características y análisis demográfico por edad, sexo y distribución geográfica.
+
+
+📫 **Contacto:** [bryanvguerrerob@gmail.com](mailto:bryanvguerrerob@gmail.com) | [LinkedIn](https://www.linkedin.com/in/bryan-guerrero-05ab4629a/)
+
