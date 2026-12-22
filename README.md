@@ -15,9 +15,11 @@ Enfocado en transformar datos crudos en decisiones de negocio mediante limpieza,
 ### 📊 Proyectos Destacados
 1. **[Análisis de Riesgo Crediticio y Morosidad de Cartera (Excel)](https://github.com/BryGue/Analisis-riesgo-crediticio)**  
    Auditoría de calidad de datos, tablas dinámicas y dashboard ejecutivo sobre +32,500 registros crediticios para identificar factores de default y reglas de aprobación.
-2. **[Análisis Exploratorio de Divorcios en Ecuador 2024 (R)](https://github.com/BryGue/analisis-estadistico-divorcios-guayaquil-2024)**  
+2. [Análisis Estadístico de Precios de Viviendas en Portugal (R)](https://github.com/BryGue/analisis-estadistico-viviendas-portugal)  
+   EDA, pruebas de hipótesis (*t*-Student, ANOVA y Tukey) y regresión lineal múltiple ($R^2 = 0.739$) sobre +26,000 viviendas para modelar el impacto de la ubicación, eficiencia energética y equipamiento en el precio.
+3. **[Análisis Exploratorio de Divorcios en Ecuador 2024 (R)](https://github.com/BryGue/analisis-estadistico-divorcios-guayaquil-2024)**  
    Limpieza, segmentación demográfica y análisis estadístico de tendencias nacionales con visualización de datos.
-3. **[Análisis Estadístico de Matrimonios en Ecuador 2023 (Python)](https://github.com/BryGue/analisis-matrimonios-ecuador-inec-2023)**
+4. **[Análisis Estadístico de Matrimonios en Ecuador 2023 (Python)](https://github.com/BryGue/analisis-matrimonios-ecuador-inec-2023)**
    Incluye limpieza de valores faltantes, imputación estadística, ingeniería de características y análisis demográfico por edad, sexo y distribución geográfica.
 
 
